@@ -1,58 +1,38 @@
-<h1 align="center">Hi 👋, I'm Vishal, Full Stack Developer</h1>
+<h1 align="center">Vishal Bodkhe</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;Next.js+React+Node.js+MongoDB;TailwindCSS+C+CPP+Lover;Always+Learning+Something+New!&center=true&width=500&height=50">
+  <strong>Full Stack Developer</strong> · Pune, India · Open to relocation<br>
+  <a href="https://vishal-bodkhe-portfolio-2-0.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/vishal-bodkhe/">LinkedIn</a>
 </p>
 
+I build web applications with **React, TypeScript, Node.js and PostgreSQL**. I like working through the details that make software useful to a team, from calculating a kiln worker’s weekly pay to deciding who can view a customer’s quotation.
 
-<h3 align="center">Building cool stuff with code 🚀</h3>
+I’m looking for a **full-stack, frontend or backend** role and can start immediately.
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/3e/68/84/3e6884c71181c10bb1a09ac0492d4e3e.gif" alt="20 year old coding" width="400" />
-</p>
+## Featured work
 
----
+### [BrickSetu](https://github.com/vishalbodkhe531/Bricksetu) · Brick kiln management
 
-### 🚀 About Me
+At a brick kiln, the number of bricks a worker makes can differ from the number they’re paid for. I built a Marathi and English interface that applies local piece-rate rules, tracks wage advances and carries the balance into weekly payroll. Managers can review each settlement before marking it as paid.
 
-- 🌟 I work with **Next.js**, **React.js**, **Node.js**, **Express.js**, **MongoDB**  
-- 🎨 I love creating stunning UIs with **Tailwind CSS**
-- 👨‍💻 I have strong roots in **C** and **C++**
-- 🧠 Currently diving deep into **AI integrations with Next.js**, **MCP Servers**, and building my own **NPM packages**!
-- 🔗 Check out my portfolio: [Portfolio Website](https://portfolio-sand-nine-34.vercel.app/)
+**Next.js · TypeScript · PostgreSQL · Prisma · Supabase**  
+[View the worker roster, wage ledger and daily work screens](https://github.com/vishalbodkhe531/Bricksetu#readme)
 
----
+### [Collaborative Code Editor](https://github.com/vishalbodkhe531/Realtime-Collaborative-Code-Editor-2.0) · Real-time editing
 
-### 🛠️ Tech Stack
+I connected CodeMirror to Yjs and Liveblocks so multiple people can edit the same file at once. Users can run code in several languages and return to earlier sessions through their room history.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,mongodb,tailwindcss,cpp,c,git,github,vscode" />
-</p>
+**Next.js · TypeScript · CodeMirror · Yjs · Liveblocks · MongoDB**
 
----
+### [GitOps Deployment Pipeline](https://github.com/vishalbodkhe531/Gitops-K8s-Argocd-Pipeline) · Kubernetes deployments
 
-### 🌟 Dynamic Info
+I set up GitHub Actions to build a Docker image and update its tag in Git. Argo CD then syncs the Kubernetes deployment with the version recorded in the repository.
 
-| Currently Exploring | Favorite Stack | Dream |
-|:-------------------|:--------------|:------|
-| AI Integration, MCP Servers, NPM Package Development | Next.js + Node.js + MongoDB + TailwindCSS | Build amazing AI-powered products and contribute to Open Source |
+**GitHub Actions · Docker · Kubernetes · Argo CD**
 
----
+## Other work
 
-### 🎯 Latest Projects Sneak Peek
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishalbodkhe531&theme=react-dark&area=true" alt="activity graph" />
-</p>
-
----
-
-### 🎮 Fun Time — Animated Snake Eating My Contributions 🐍
-
-<p align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</p>
-
----
-
-<p align="center">✨ Keep Learning, Keep Growing ✨</p>
+- **Enterprise CRM** — I built React screens and REST APIs for lead conversion, follow-ups and quotations. I also implemented role-based access controls and integrated Razorpay payments.
+- **AI search for BrickSetu** — I combined PostgreSQL records and Pinecone vector search to give Gemini relevant context and let users check the sources behind an answer.
+- **[AI Mock Interview](https://github.com/vishalbodkhe531/AI-Mock-Interview-Updated-Version)** — I built an interview practice app that transcribes spoken answers and generates feedback.
